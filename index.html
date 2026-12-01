@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Uma Viagem pelos Seus Universos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="particles" class="particles" aria-hidden="true"></div>
+  <canvas id="confetti-canvas" class="confetti-canvas" aria-hidden="true"></canvas>
+
+  <main class="book-stage">
+    <div class="progress-bar" id="progress-bar" aria-label="Progresso da leitura">
+      <div class="progress-fill" id="progress-fill"></div>
+    </div>
+
+    <section class="page-card" id="page-card" aria-live="polite">
+      <div class="chapter-badge" id="chapter-badge">Prólogo</div>
+      <div class="universe-icon" id="universe-icon" aria-hidden="true">📖</div>
+      <h1 class="page-title" id="page-title">Uma Viagem pelos Seus Universos</h1>
+      <p class="page-subtitle" id="page-subtitle"></p>
+      <blockquote class="page-quote" id="page-quote" hidden></blockquote>
+      <p class="page-body" id="page-body"></p>
+
+      <div class="surprise-box" id="surprise-box" hidden>
+        <button type="button" class="btn btn-secondary" id="surprise-btn">Abrir uma surpresa extra ✨</button>
+        <p class="surprise-text" id="surprise-text" hidden></p>
+      </div>
+
+      <div class="actions">
+        <button type="button" class="btn btn-ghost" id="prev-btn" hidden>← Voltar</button>
+        <button type="button" class="btn btn-primary" id="next-btn">Começar a Viagem →</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
